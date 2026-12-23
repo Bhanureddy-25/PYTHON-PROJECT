@@ -1,0 +1,43 @@
+
+Error 1:
+
+def load_data():
+    if not DATA_FILE.exists():
+        return [], {}
+    try:
+        with open(DATA_FILE, "r", encoding="utf-8") as file:
+            data = json.load(file)
+    except (json.JSONDecodeError, OSError):
+        print("Warning: Could not read saved records. Starting with empty records.")
+        return [], {}
+
+
+Error 2:
+
+def save_employees(employees, departments):
+    data = {"employees": [e.to_dict() for e in employees],
+            "departments": [d.name for d in departments.values()]}
+    with open(DATA_FILE, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
+
+
+
+
+
+
+
+
+def save_employees(employees, departments):
+    data = {
+        "employees": [e.to_dict() for e in employees],
+        "departments": [d.name for d in departments.values()]
+    }
+
+    try:
+        with open(DATA_FILE, "w", encoding="utf-8") as file:
+            json.dump(data, file, indent=4)
+
+    except OSError:
+        print("File Error: Unable to save employee records.")
+
+

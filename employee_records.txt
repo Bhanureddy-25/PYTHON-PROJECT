@@ -1,0 +1,123 @@
+{
+    "employees": [
+        {
+            "employee_id": "EMP001",
+            "name": "sai",
+            "department": "it",
+            "base_salary": 45000.0,
+            "rating": 4,
+            "role": "Developer",
+            "extra": {
+                "programming_language": "python"
+            }
+        },
+        {
+            "employee_id": "EMP002",
+            "name": "Rahul",
+            "department": "hr",
+            "base_salary": 55000.0,
+            "rating": 5,
+            "role": "Manager",
+            "extra": {
+                "team_size": 8
+            }
+        },
+        {
+            "employee_id": "EMP003",
+            "name": "Priya",
+            "department": "it",
+            "base_salary": 40000.0,
+            "rating": 3,
+            "role": "Developer",
+            "extra": {
+                "programming_language": "java"
+            }
+        },
+        {
+            "employee_id": "EMP004",
+            "name": "Arjun",
+            "department": "finance",
+            "base_salary": 60000.0,
+            "rating": 4,
+            "role": "Manager",
+            "extra": {
+                "team_size": 5
+            }
+        },
+        {
+            "employee_id": "EMP005",
+            "name": "Sneha",
+            "department": "it",
+            "base_salary": 18000.0,
+            "rating": 5,
+            "role": "Intern",
+            "extra": {
+                "duration": 6
+            }
+        },
+        {
+            "employee_id": "EMP006",
+            "name": "Kiran",
+            "department": "development",
+            "base_salary": 50000.0,
+            "rating": 2,
+            "role": "Developer",
+            "extra": {
+                "programming_language": "javascript"
+            }
+        },
+        {
+            "employee_id": "EMP007",
+            "name": "Anjali",
+            "department": "marketing",
+            "base_salary": 52000.0,
+            "rating": 4,
+            "role": "Manager",
+            "extra": {
+                "team_size": 10
+            }
+        },
+        {
+            "employee_id": "EMP008",
+            "name": "Vikram",
+            "department": "testing",
+            "base_salary": 20000.0,
+            "rating": 3,
+            "role": "Intern",
+            "extra": {
+                "duration": 3
+            }
+        },
+        {
+            "employee_id": "EMP009",
+            "name": "Meena",
+            "department": "development",
+            "base_salary": 48000.0,
+            "rating": 5,
+            "role": "Developer",
+            "extra": {
+                "programming_language": "c++"
+            }
+        },
+        {
+            "employee_id": "EMP010",
+            "name": "Rohit",
+            "department": "design",
+            "base_salary": 22000.0,
+            "rating": 4,
+            "role": "Intern",
+            "extra": {
+                "duration": 4
+            }
+        }
+    ],
+    "departments": [
+        "it",
+        "hr",
+        "finance",
+        "development",
+        "marketing",
+        "testing",
+        "design"
+    ]
+}
